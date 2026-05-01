@@ -1,0 +1,45 @@
+:root {
+  /* cores */
+  --color-primary: #33A8DB;
+  --color-primary-dark: #1472B7;
+  --color-primary-alt: #1572B7;
+  --color-primary-light: #3BA1CD;
+  --color-accent: #31A8DD;
+
+  --color-bg: black;
+  --color-text: white;
+  --color-surface: #252525;
+
+  /* transparência */
+  --color-primary-transparent: #33A8DB80;
+
+  /* espaçamento */
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 32px;
+  --space-xl: 60px;
+  --space-xxl: 100px;
+
+  /*  tamanhos */
+  --width-content: 800px;
+  --width-banner-content: 600px;
+  --width-module: 530px;
+
+  --height-banner: 600px;
+  --height-section: 560px;
+  --size-logo: 260px;
+
+  /* bordas */
+  --radius-round: 50%;
+  --radius-pill: 100px;
+  --radius-button: 30px;
+
+  /* gradientes */
+  --gradient-primary: linear-gradient(var(--color-primary), var(--color-primary-dark));
+  --gradient-button: linear-gradient(var(--color-primary-light), var(--color-primary-alt));
+  --gradient-banner: linear-gradient(
+    rgba(0, 0, 0, .6),
+    rgba(49, 168, 221, .2),
+    rgba(0, 0, 0, .6)
+  );
+}
